@@ -1,0 +1,24 @@
+{
+    "user_data" : [
+        {
+          "name": "bharath",
+          "email": "bharathk@gmail.com"
+        },
+        {
+          "name": "bharath",
+          "email": "bharathk@gmail.com",
+          "password": "Test@123",
+          "dob": { "day": "10", "month": "5", "year": "1995" },
+          "firstname": "Bharath",
+          "lastname": "Kumar",
+          "company": "ABC Corp",
+          "address1": "123 Main Street",
+          "address2": "Apt 4B",
+          "country": "India",
+          "state": "Karnataka",
+          "city": "Bangalore",
+          "zipcode": "560001",
+          "mobile": "9876543210"
+      }
+    ]
+}
